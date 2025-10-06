@@ -11,7 +11,7 @@ tipos_arquivos = {
     "Vídeos": [".mp4", ".mkv", ".avi", ".mov", ".wmv"],
     "Músicas": [".mp3", ".wav", ".aac", ".flac", ".ogg"],
     "Instaladores": [".exe", ".msi"],
-    "Outros": []  # Caso não se encaixe em nenhuma categoria
+    "Outros": []
 }
 
 def descobrir_categoria(extensao):
@@ -34,8 +34,8 @@ for arquivo in os.listdir(pasta_alvo):
 
     try:
         shutil.move(caminho_arquivo, pasta_destino)
-        print(f"✅ {arquivo} → {categoria}")
+        print(f"{arquivo} → {categoria}")
     except Exception as e:
-        print(f"⚠️ Erro ao mover {arquivo}: {e}")
+        print(f"Erro ao mover {arquivo}: {e}")
 
 print("\nOrganização concluída com sucesso!")
